@@ -7,7 +7,7 @@ configurations.compileClasspath {
 
 dependencies {
     implementation("org.ow2.asm:asm:9.11.1")
-    implementation("com.github.javaparser:javaparser-core:3.28.2")
+    implementation("com.github.javaparser:javaparser-core:3.29.0")
     compileOnly("org.gradlex:extra-java-module-info:1.14.2")
     compileOnly("com.autonomousapps:dependency-analysis-gradle-plugin:3.20.4")
 }
